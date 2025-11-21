@@ -1,0 +1,9 @@
+{
+  "name": "Roteirinho 085 v7.3",
+  "description": "O planejador de viagens definitivo com IA Premium. Versão 7.3.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
